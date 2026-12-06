@@ -2,16 +2,18 @@
   "items": [
     {
       "image": "/bilder/photo-2026-02-28-13-19-23.jpg",
-      "title": "Infrarot Sauna mit Altholz"
+      "title": "Infrarot Sauna Massarbeit",
+      "subtitle": "Altholz"
     },
     {
       "image": "/bilder/schreibtisch-mac.jpg",
       "title": "Schreibtisch-Kombination höhenverstellbar",
-      "subtitle": "Eiche"
+      "subtitle": "Eiche massiv"
     },
     {
       "image": "/bilder/nachttisch-mit-lampe.jpg",
-      "title": "Nachttisch aus Ebenholz Furnier"
+      "title": "Nachttisch auf Mass",
+      "subtitle": "Ebenholz Furnier"
     },
     {
       "image": "/bilder/esstisch-eiche.jpg",
@@ -26,7 +28,7 @@
     {
       "image": "/bilder/bank-eiche-zinken.jpg",
       "title": "Sitzbank mit Schwalbenschwanzverbinder",
-      "subtitle": "Eiche, offene Zinkung"
+      "subtitle": "Eiche massiv, offene Zinkung"
     },
     {
       "image": "/bilder/detail-1.jpg",
@@ -36,22 +38,22 @@
     {
       "image": "/bilder/schreibtisch-eiche.jpg",
       "title": "Sofatisch auf Armlehne",
-      "subtitle": "Nussbaum"
+      "subtitle": "Nussbaum massiv"
     },
     {
       "image": "/bilder/detail-2.jpg",
       "title": "\"Konzentrations Wand\" für die Schule",
-      "subtitle": "auf Ständer"
+      "subtitle": "Multiplex Birke"
     },
     {
       "image": "/bilder/sideboard-kirsche-3.jpg",
-      "title": "Sideboard aus Kirsche",
-      "subtitle": "Projektarbeit Raik"
+      "title": "Sideboard Projektarbeit Raik ",
+      "subtitle": "Kirsche massiv (Landschi Hof)"
     },
     {
       "image": "/bilder/sideboard-kirsche-2.jpg",
-      "title": "Schubladenstock Kirschholz mit MDF",
-      "subtitle": ""
+      "title": "Schubladenstock ",
+      "subtitle": "Kirschholz mit MDF"
     },
     {
       "image": "/bilder/gestell-montiert.jpg",
@@ -65,12 +67,13 @@
     },
     {
       "image": "/bilder/20170525_110602.jpg",
-      "title": "Nussbaum Clubtisch"
+      "title": "Clubtisch auf Balkon",
+      "subtitle": "Nussbaum massiv"
     },
     {
       "image": "/bilder/img_20181129_212934.jpg",
-      "title": "Esstisch  Anita",
-      "subtitle": "Nussbaum 305 x 105"
+      "title": "Esstisch   305cm x 105cm",
+      "subtitle": "Nussbaum massiv"
     },
     {
       "image": "/bilder/20171108_202319.jpg",
@@ -80,11 +83,11 @@
     {
       "image": "/bilder/20170429_154539.jpg",
       "title": "Schalen gedrechselt",
-      "subtitle": "Nussbaum roh"
+      "subtitle": "Nussbaum"
     },
     {
       "image": "/bilder/muster-mit-plan-1.jpg",
-      "title": "Muster mit Plan Nachttisch Sabrina",
+      "title": "Muster mit Plan Nachttisch",
       "subtitle": "Ebenholz"
     }
   ]
