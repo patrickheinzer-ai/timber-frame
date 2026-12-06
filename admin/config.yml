@@ -24,6 +24,24 @@ collections:
               - { label: "Bild", name: "image", widget: "image" }
               - { label: "Titel", name: "title", widget: "string" }
               - { label: "Untertitel", name: "subtitle", widget: "string", required: false }
+  - name: "berichte"
+    label: "Aus der Werkstatt"
+    files:
+      - name: "berichte"
+        label: "Projektberichte"
+        file: "berichte.json"
+        fields:
+          - label: "Berichte"
+            name: "items"
+            widget: "list"
+            label_singular: "Bericht"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Titel", name: "title", widget: "string" }
+              - { label: "Datum", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, picker_utc: true }
+              - { label: "Bild", name: "image", widget: "image", required: false }
+              - { label: "Anrisstext (auf der Karte)", name: "lead", widget: "string" }
+              - { label: "Text (leere Zeile = neuer Abschnitt)", name: "text", widget: "text" }
   - name: "leistungen"
     label: "Leistungen"
     files:

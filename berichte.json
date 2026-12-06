@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "title": "Vom Plan zum Muster",
+      "date": "2026-12-06",
+      "image": "/bilder/muster-mit-plan-1.jpg",
+      "lead": "Warum vor jedem grösseren Möbel ein Muster entsteht.",
+      "text": "[TEXT FOLGT — hier beschreibst du, wie du vorgehst: Zeichnung, Muster, was sich daran noch ändert.]\n\nEin leerer Absatz im Text erzeugt einen neuen Abschnitt auf der Seite."
+    },
+    {
+      "title": "Offene Zinkung von Hand",
+      "date": "2026-12-06",
+      "image": "/bilder/bank-eiche-zinken.jpg",
+      "lead": "Was sie aushält und warum sie sichtbar bleibt.",
+      "text": "[TEXT FOLGT]"
+    },
+    {
+      "title": "Oberflächen ohne Lack",
+      "date": "2026-12-06",
+      "image": "/bilder/nachttisch-mit-lampe.jpg",
+      "lead": "Öl, Wachs und was das im Alltag heisst.",
+      "text": "[TEXT FOLGT]"
+    }
+  ]
+}
